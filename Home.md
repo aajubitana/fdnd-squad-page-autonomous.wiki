@@ -12,7 +12,7 @@ Bij dit project heb ik me vooral bezig gehouden met het meedenken en ontwerpen v
 # Ontwerpen
 
 Ben ook hier eerst begonnen met schetsen maken voor het idee van de squadpagina.
-Hierbij kwam logo design vormgeving kleur, contrast en leesbaarheid aanbod.
+Hierbij kwam logo design vormgeving kleur, contrast, leesbaarheid  en responsive design aanbod.
 
 ![schetssquadpage1](https://github.com/aajubitana/fdnd-squad-page-autonomous/blob/main/Schetsen%20Sprint%201/Squadpage/Schetssquadpage1.jpg)
 ![schetssquadpage2](https://github.com/aajubitana/fdnd-squad-page-autonomous/blob/main/Schetsen%20Sprint%201/Squadpage/Schetssquadpage2.jpg)
